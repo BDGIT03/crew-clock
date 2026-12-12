@@ -5,7 +5,7 @@ const API = 'https://crew-clock.delangeaudio.workers.dev'
 
 document.querySelector<HTMLDivElement>('#app')!.innerHTML = `
   <header>
-    <div class="brand">CREW CLOCK</div>
+    <div class="brand">LAZY CLOCK</div>
     <span class="subtitle">Your shift companion</span>
   </header>
   <main>
