@@ -13,7 +13,7 @@ export async function runScheduler(env) {
       SELECT 1 FROM subscriptions
       WHERE subscriptions.user_id = users.id
     )
-    LIMIT 10
+    LIMIT 25
   `).all()
 
   for (const user of users) {
