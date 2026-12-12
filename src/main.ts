@@ -444,7 +444,7 @@ pushPanel.innerHTML = `
   <button id="enable-push">Enable device notifications</button>
   <button id="test-push" class="secondary">Send test notification</button>
   <p>iPhone: open in Safari and use Share → Add to Home Screen.
-  Open Crew Clock from your Home Screen before enabling notifications.</p>
+  Open Lazy Clock from your Home Screen before enabling notifications.</p>
   <p>Android: open in Chrome and choose Install app or Add to Home Screen.</p>
 `
 
@@ -490,13 +490,13 @@ if ('serviceWorker' in navigator) {
 el('enable-push').onclick = async () => {
   try {
     if (accountMode !== 'registered' || !token) {
-      throw new Error('Create your Crew Clock account first.')
+      throw new Error('Create your Lazy Clock account first.')
     }
 
     if (!('Notification' in window) ||
         !('PushManager' in window)) {
       throw new Error(
-        'Install Crew Clock on your Home Screen and open it there.'
+        'Install Lazy Clock on your Home Screen and open it there.'
       )
     }
 
@@ -662,7 +662,7 @@ function renderEmployers(events: ICAL.Event[]) {
 
 const deleteButton = node('button', 'Delete my account', 'secondary')
 deleteButton.onclick = async () => {
-  if (!confirm('Permanently delete your Crew Clock account?')) return
+  if (!confirm('Permanently delete your Lazy Clock account?')) return
 
   try {
     const response = await fetch(API + '/user/account', {

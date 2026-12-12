@@ -57,7 +57,7 @@ function validateFeed(value) {
   )
   if (
     url.origin !== 'https://m4.lasso.io' ||
-    !/^\/calendars\/feed\/[a-f0-9-]+\/lasso\.ics$/i.test(url.pathname) ||
+    !/^\/calendars\/feed\/[a-f0-9-]+\/lasso(?:_user)?\.ics$/i.test(url.pathname) ||
     url.username || url.password || url.search || url.hash
   ) throw new Error('Invalid calendar link')
   return url.href

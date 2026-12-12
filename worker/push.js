@@ -99,7 +99,7 @@ export async function pushRoutes(request, env, user, headers) {
         const status = await sendPush(
           JSON.parse(row.subscription_json),
           {
-            title: 'Crew Clock',
+            title: 'Lazy Clock',
             body: 'Test notification successful!',
             tag: 'crew-test'
           },

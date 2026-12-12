@@ -52,7 +52,7 @@ export default {
 
     if (url.pathname === "/health") {
       return json({
-        app: "Crew Clock",
+        app: "Lazy Clock",
         status: "online",
         version: "0.5.0"
       });
@@ -76,7 +76,7 @@ export default {
 
         if (
           feed.origin !== "https://m4.lasso.io" ||
-          !/^\/calendars\/feed\/[a-f0-9-]+\/lasso\.ics$/i.test(feed.pathname) ||
+          !/^\/calendars\/feed\/[a-f0-9-]+\/lasso(?:_user)?\.ics$/i.test(feed.pathname) ||
           feed.username || feed.password ||
           feed.search || feed.hash
         ) {

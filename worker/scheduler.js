@@ -100,7 +100,7 @@ export async function runScheduler(env) {
                   title: action === 'in'
                     ? 'Time to clock in'
                     : 'Time to clock out',
-                  body: 'Open Crew Clock to check your shift.',
+                  body: 'Open Lazy Clock to check your shift.',
                   tag: shiftId + ':' + action
                 },
                 env
