@@ -1,0 +1,131 @@
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #f4f5f7;
+  background: #101216;
+  font-synthesis: none;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+#app { max-width: 580px; margin: auto; padding: 24px; }
+header { padding: 24px 0; }
+.brand {
+  font-size: 28px;
+  font-weight: 900;
+  letter-spacing: 3px;
+  color: #64e5ae;
+}
+.subtitle { color: #9299a5; }
+.panel {
+  background: #1c2027;
+  border: 1px solid #303640;
+  border-radius: 16px;
+  padding: 20px;
+  margin: 14px 0;
+}
+.featured { border-color: #64e5ae; }
+.countdown {
+  font-size: 30px;
+  font-weight: 800;
+  color: #64e5ae;
+}
+h2 { font-size: 20px; }
+h3 { font-size: 17px; margin: 10px 0; }
+p, small { color: #a6aeba; }
+input, button {
+  width: 100%;
+  border-radius: 10px;
+  padding: 15px;
+  font-size: 16px;
+  margin: 6px 0;
+}
+input {
+  background: #101216;
+  color: white;
+  border: 1px solid #414854;
+}
+button {
+  border: 0;
+  background: #64e5ae;
+  color: #101216;
+  font-weight: 700;
+  cursor: pointer;
+}
+#status {
+  color: #a6aeba;
+  font-size: 13px;
+  margin: 12px 0;
+}
+#disconnect { background: #303640; color: white; }
+
+.secondary {
+  background: #303640;
+  color: #f4f5f7;
+}
+#clock-out {
+  background: #efb76b;
+}
+#punch-status {
+  font-size: 13px;
+}
+label {
+  font-size: 13px;
+  color: #a6aeba;
+}
+
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 20px 0;
+}
+.setting-row p {
+  font-size: 12px;
+  margin: 5px 0;
+}
+input.toggle {
+  appearance: none;
+  width: 52px;
+  min-width: 52px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  border-radius: 30px;
+  background: #555c66;
+  position: relative;
+  cursor: pointer;
+}
+input.toggle:checked {
+  background: #64e5ae;
+}
+input.toggle::after {
+  content: '';
+  position: absolute;
+  width: 24px;
+  height: 24px;
+  top: 3px;
+  left: 3px;
+  border-radius: 50%;
+  background: white;
+  transition: transform .15s;
+}
+input.toggle:checked::after {
+  transform: translateX(22px);
+}
+select {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0 16px;
+  border-radius: 10px;
+  border: 1px solid #414854;
+  background: #101216;
+  color: white;
+  font-size: 15px;
+}
+hr {
+  border: 0;
+  border-top: 1px solid #303640;
+  margin: 20px 0;
+}

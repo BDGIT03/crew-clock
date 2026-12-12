@@ -1,0 +1,22 @@
+{
+  "name": "crew-clock",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-11",
+  "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "crew_clock_db",
+      "database_name": "crew-clock-db",
+      "database_id": "fc40d8bc-dc2a-49a2-aaa4-3f1c4f7d28ca"
+    }
+  ],
+  "compatibility_flags": [
+    "nodejs_compat",
+    "fetch_redirect_error"
+  ],
+  "triggers": {
+    "crons": [
+      "*/5 * * * *"
+    ]
+  }
+}
