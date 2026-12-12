@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "Crew Clock",
-  "short_name": "Crew Clock",
+  "name": "Lazy Clock",
+  "short_name": "Lazy Clock",
   "description": "Your shift companion",
   "start_url": "./",
   "scope": "./",

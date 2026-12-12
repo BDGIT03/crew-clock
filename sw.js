@@ -13,7 +13,7 @@ self.addEventListener('push', event => {
 
   event.waitUntil(
     self.registration.showNotification(
-      data.title || 'Crew Clock',
+      data.title || 'Lazy Clock',
       {
         body: data.body || 'Check your shift.',
         icon: './icon-192.png',
